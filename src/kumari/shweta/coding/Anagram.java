@@ -22,6 +22,7 @@ public class Anagram {
             }
         }
         System.out.println(map.values());
+        map.forEach((key,value)->System.out.println(key+"--anagram is "+ value));
     }
 
     //Using stream
